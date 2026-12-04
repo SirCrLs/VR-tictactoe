@@ -8418,6 +8418,56 @@ Transform:
   m_Children: []
   m_Father: {fileID: 73344696}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1469110619
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1469110621}
+  - component: {fileID: 1469110620}
+  m_Layer: 0
+  m_Name: Tablero
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1469110620
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1469110619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a76a20cdfe824b49ac9c3163384c74b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicTacToeManager
+  prefabX: {fileID: 8805595864687292954, guid: 1aa56fe1683027240a47d7105e4f44c7, type: 3}
+  prefabO: {fileID: 1823793044602217839, guid: 7e91e8046c799944faccde268bdc89b8, type: 3}
+  materialCasilla: {fileID: 2100000, guid: 58cdc6e7c8766944cb149d568d34926e, type: 2}
+  tamanoCasilla: 0.22
+  separacion: 0.25
+  manoDerecha: {fileID: 1267127937}
+--- !u!4 &1469110621
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1469110619}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.3, z: 1.2}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1474175103
 GameObject:
   m_ObjectHideFlags: 0
@@ -11268,3 +11318,4 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 99882492}
   - {fileID: 948050924}
+  - {fileID: 1469110621}
